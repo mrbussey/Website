@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Step 3 — Persistent agent instructions | MrBussey Consulting</title><link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../assets/reference.css"></head>
+<body class="reference" data-page="epaf-with-ai/step-3-persistent-agent-instructions.html" data-root=".."><a class="skip" href="#content">Skip to content</a>
+<header><div class="wrap top"><a class="brand" href="../../index.html"><img src="../../assets/mrb-logo.svg" alt="" width="2022" height="778"><span>MrBussey<small>Consulting LLC</small></span></a>
+<nav aria-label="Main navigation"><a href="../../six-pillars/index.html">Services</a><a href="../../projects/index.html" aria-current="page">Projects</a><a href="../../sql-data-platforms/index.html">Data platforms</a><a href="../../about/index.html">Experience</a><a href="../../contact/index.html">Contact</a></nav>
+<a class="nav-cv" href="../../files/index.html">CV</a></div></header>
+<div class="reference-bar"><div class="wrap reference-tools"><a href="../index.html">EPAF Technical Reference</a><div><button type="button" aria-controls="nav" aria-expanded="true" id="toggle">Contents</button><button type="button" onclick="window.print()">Print</button></div></div></div>
+<div class="wrap reference-layout"><nav id="nav" aria-label="EPAF reference contents"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main id="content" class="reference-content"><article><p class="reference-chapter">3. EPAF with AI</p><h1>Step 3 — Persistent agent instructions</h1><p>Use the approved workspace-local EPAF copy provisioned in Step 2 as the engineering authority, not the mutable central source. Record its release version and do not modify it without authorization.</p><pre># AGENTS.md (proposed baseline)
+Follow approved architecture, ADRs, contracts and governance.
+Reuse approved modules; do not duplicate framework functionality.
+Preserve PowerShell 7 cross-platform compatibility.
+Bundle runtime and transitive dependencies; preserve versions.
+Resolve modules locally; exclude build-only components.
+Run mandatory Quality Gates and isolated acceptance tests.
+Do not weaken controls or modify shared framework without authorization.
+Record actual progress and validation evidence.
+Stop for conflicts, architectural changes or expanded permissions.
+Do not access production, publish or deploy without authorization.</pre><section class="expanded-reference"><h3>Detailed reference</h3><p>The proposed AGENTS.md should establish architectural authority, requirement traceability, approved contracts, reuse, PowerShell 7 compatibility, version preservation, local dependency resolution, exclusion of build-only modules, isolated acceptance and mandatory Quality Gates. Require evidence, persistent progress and explicit escalation for architectural conflicts, missing permissions, policy exceptions or unavailable resources. Do not access secrets, publish or deploy without authorization. Repository instructions must be discoverable from the actual agent workspace.</p></section></article><div class="page-links"><a href="../index.html">Home</a> <a href="step-2-establish-workspace.html">Previous: Step 2 — Establish workspace</a> <a href="step-4-start-agent.html">Next: Step 4 — Start agent</a> </div></main></div>
+<footer><div class="wrap foot"><p>© 2025 MrBussey Consulting LLC</p><div><a href="mailto:Richard@MrBussey.com">Email</a><a href="https://www.linkedin.com/in/misterbussey">LinkedIn</a><a href="../../files/index.html">Download CV</a></div></div></footer><script src="../assets/reference.js"></script></body></html>

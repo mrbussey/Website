@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Step 1 — Prepare the environment</title><link href="../assets/reference.css" rel="stylesheet"/></head><body data-page="conventional-epaf-user-guide/step-1-prepare-the-environment.html" data-root=".."><header><button aria-controls="nav" aria-expanded="true" id="toggle">☰ Navigation</button><img alt="MrB logo" class="brand-logo" src="../assets/MrB_logo_transparent.svg"/><strong>MrBussey Consulting LLC ·  EPAF</strong><button onclick="window.print()">Print</button></header><nav id="nav"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main><article><h2>2. Conventional EPAF user guide</h2><h3>Step 1 — Prepare the environment</h3><p>PowerShell 7, Git, Pester, PSScriptAnalyzer; VS Code recommended; .NET SDK, Docker and Pode as applicable. Use approved dependency versions.</p><pre>$PSVersionTable
+git --version
+Get-Module -ListAvailable -Name Pester,PSScriptAnalyzer,Pode
+docker --version</pre><section class="expanded-reference"><h3>Detailed reference</h3><h4>Prerequisites</h4><p>Install approved versions of PowerShell 7, Git, Pester and PSScriptAnalyzer. VS Code and its PowerShell extension are optional development tools. .NET SDK, Docker and Pode are conditional on product requirements. Verify Windows and Linux compatibility and available local test resources.</p><pre>$PSVersionTable
+git --version
+Get-Module -ListAvailable -Name @('Pester','PSScriptAnalyzer','Pode')
+dotnet --info
+docker --version</pre><p>The final two commands are conditional; missing optional tooling is not necessarily a blocker.</p></section></article><div class="page-links"><a href="../index.html">Home</a> <a href="index.html">Previous: Overview</a> <a href="step-2-obtain-epaf.html">Next: Step 2 — Obtain EPAF</a> </div><footer>EPAF Technical Reference · Offline reference</footer></main><script src="../assets/reference.js"></script></body></html>

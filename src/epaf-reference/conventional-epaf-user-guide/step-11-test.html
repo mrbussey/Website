@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Step 11 — Test</title><link href="../assets/reference.css" rel="stylesheet"/></head><body data-page="conventional-epaf-user-guide/step-11-test.html" data-root=".."><header><button aria-controls="nav" aria-expanded="true" id="toggle">☰ Navigation</button><img alt="MrB logo" class="brand-logo" src="../assets/MrB_logo_transparent.svg"/><strong>MrBussey Consulting LLC ·  EPAF</strong><button onclick="window.print()">Print</button></header><nav id="nav"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main><article><h2>2. Conventional EPAF user guide</h2><h3>Step 11 — Test</h3><pre>Describe 'Get-DatabaseStorageHealth' {
+ It 'Returns Warning at threshold' {
+  (Get-DatabaseStorageHealth -DatabaseName TestDB -UtilizationPercent 80).Status | Should -Be 'Warning'
+ }
+}
+Invoke-Pester -Path ./Tests -CI</pre><p>Load the function using the approved test setup. Test healthy, warning, critical and invalid threshold ordering.</p><section class="expanded-reference"><h3>Detailed reference</h3><h4>Additional Pester acceptance examples</h4><pre>Describe 'Storage classification' {
+ It 'Classifies 50 percent as healthy' {
+  (Get-DatabaseStorageHealth -DatabaseName TestDB -UtilizationPercent 50).Status | Should -Be 'Healthy'
+ }
+ It 'Classifies 90 percent as critical' {
+  (Get-DatabaseStorageHealth -DatabaseName TestDB -UtilizationPercent 90).Status | Should -Be 'Critical'
+ }
+ It 'Rejects inverted thresholds' {
+  { Get-DatabaseStorageHealth -DatabaseName TestDB -UtilizationPercent 50 -WarningThreshold 95 -CriticalThreshold 90 } | Should -Throw
+ }
+}</pre><p>Import the function through approved test setup. Include boundary, failure, integration, security, configuration and platform tests. Pester success alone is not a complete Quality Gate.</p></section></article><div class="page-links"><a href="../index.html">Home</a> <a href="step-10-configure-environments.html">Previous: Step 10 — Configure environments</a> <a href="step-12-execute-quality-gate.html">Next: Step 12 — Execute Quality Gate</a> </div><footer>EPAF Technical Reference · Offline reference</footer></main><script src="../assets/reference.js"></script></body></html>

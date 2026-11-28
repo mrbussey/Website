@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Step 10 — Configure environments</title><link href="../assets/reference.css" rel="stylesheet"/></head><body data-page="conventional-epaf-user-guide/step-10-configure-environments.html" data-root=".."><header><button aria-controls="nav" aria-expanded="true" id="toggle">☰ Navigation</button><img alt="MrB logo" class="brand-logo" src="../assets/MrB_logo_transparent.svg"/><strong>MrBussey Consulting LLC ·  EPAF</strong><button onclick="window.print()">Print</button></header><nav id="nav"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main><article><h2>2. Conventional EPAF user guide</h2><h3>Step 10 — Configure environments</h3><p>Example thresholds: storage warning 80%, critical 90%, maximum backup age 24 hours, execution timeout 300 seconds. Separate development, testing and production settings; use credential references, never plaintext secrets.</p><section class="expanded-reference"><h3>Detailed reference</h3><h4>Illustrative configuration</h4><pre>@{
+ Storage = @{ Warning = 80; Critical = 90 }
+ Backup = @{ MaximumAgeHours = 24 }
+ Execution = @{ TimeoutSeconds = 300 }
+ Logging = @{ Level = 'Information' }
+ Auditing = @{ Enabled = $true }
+ Credentials = @{ Reference = 'DatabaseMonitor' }
+}</pre><p>Validate configuration at startup. Separate development, testing and production values, use authorized secret stores and restrict access. This schema is illustrative.</p></section></article><div class="page-links"><a href="../index.html">Home</a> <a href="step-9-implement-business-logic.html">Previous: Step 9 — Implement business logic</a> <a href="step-11-test.html">Next: Step 11 — Test</a> </div><footer>EPAF Technical Reference · Offline reference</footer></main><script src="../assets/reference.js"></script></body></html>
