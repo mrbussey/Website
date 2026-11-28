@@ -1,29 +1,223 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About &amp; Experience | MrBussey Consulting</title>
-<meta name="description" content="Richard K. Bussey’s recent architecture, integration, data platform, and automation experience.">
-<link rel="canonical" href="https://www.mrbussey.com/about/">
-<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../styles.css"></head>
-<body><a class="skip" href="#content">Skip to content</a>
-<header><div class="wrap top"><a class="brand" href="../index.html"><img src="../assets/mrb-logo.svg" alt="" width="2022" height="778"><span>MrBussey<small>Consulting LLC</small></span></a>
-<nav aria-label="Main navigation"><a href="../six-pillars/index.html">Services</a><a href="../projects/index.html">Projects</a><a href="../sql-data-platforms/index.html">Data platforms</a><a href="../about/index.html" aria-current="page">Experience</a><a href="../contact/index.html">Contact</a></nav>
-<a class="nav-cv" href="../files/index.html">CV</a></div></header>
-<main id="content"><section class="page-head"><div class="wrap"><h1>About &amp; Experience</h1><p class="lead">Richard K. Bussey · Senior Technology Architect</p></div></section><div class="wrap section"><div class="split intro"><div><h2>Architecture and hands-on engineering</h2>
-    <p>I design and modernize enterprise data platforms, databases, integrations, and applications. I work with finance, operations, IT, and implementation teams from requirements and design through deployment and production support.</p>
-    <p>Based in the Cincinnati area and open to remote work. U.S. Marine Corps veteran, honorably discharged.</p>
-    <div class="actions"><a class="button" href="../assets/richard-k-bussey-cv.pdf" download>Download CV (PDF)</a><a class="button secondary" href="https://www.linkedin.com/in/misterbussey">LinkedIn</a></div></div><img class="portrait" src="../assets/portrait.jpg" alt="Richard K. Bussey in a dark suit and white tie" width="800" height="875"></div>
-    <div class="reading"><h2>Recent enterprise experience</h2>
-  <article class="experience-role"><h3>Telgian Corporation</h3><p class="project-name">Senior Solutions Architect | Enterprise Integration Lead</p>
-  <p class="date">September 2022 – October 2025</p><p>Provided solution architecture and integration leadership during the transition from Dynamics AX 2012 R2 to Dynamics 365 Finance &amp; Operations and Field Service.</p><ul><li>Owned integrations from requirements and source-to-target mapping through testing, deployment, monitoring, and production support. Connected Dynamics 365, Dataverse, Paycom, OptimoRoute, and Deltek Vision using C#, PowerShell, REST, OData, and T-SQL.</li><li>Built ETL/ELT workflows with validation, reconciliation, and exception handling for finance, operations, workforce, and field-service data.</li><li>Built reusable PowerShell modules and workflow automations that reduced recurring operational effort by more than 10 hours per week.</li><li>Supported multi-terabyte SQL Server environments serving more than 300 users, including query tuning, troubleshooting, and senior production escalation.</li></ul></article>
-  <article class="experience-role"><h3>AtriCure, Inc.</h3><p class="project-name">Senior Enterprise Applications Engineer / Database Architect</p>
-  <p class="date">September 2013 – July 2022</p><p>Designed and supported SQL Server, ERP, integration, and reporting platforms for a medical-device manufacturer.</p><ul><li>Designed a SQL Server Always On architecture across three data centers, with two readable secondary replicas supporting reporting, high availability, and disaster recovery.</li><li>Migrated Dynamics GP database workloads from on-premises SQL Server to Azure SQL Managed Instance using native backup and restore.</li><li>Designed data movement and reporting solutions using Azure SQL, Azure Data Factory, SSIS, Power BI, and SSRS.</li><li>Supported ERP upgrades and Tier 3 production issues, including query and execution-plan analysis, indexing, capacity planning, and recovery procedures.</li></ul></article>
-    <h2>Independent software engineering</h2>
-    <h3>Enterprise PowerShell Automation Framework (EPAF)</h3><p class="date">2012 – Present</p>
-    <p>Creator, principal architect, and lead developer. I’ve developed reusable PowerShell components, automated testing, documentation, and release governance for a modular automation framework.</p>
-    <p><a href="../projects/index.html#epaf">Explore EPAF</a> · <a href="../epaf-reference/index.html">Read the technical reference</a></p>
-    <h3>MrBERP</h3><p class="date">2026 – Present</p>
-    <p>Creator, product architect, and lead developer of a modular ERP and CRM application in active development. The project uses PowerShell, Pode, and SQLite. The CV records a release quality gate with 208 passing Pester tests.</p>
-    <p><a href="../projects/index.html#mrberp">Explore MrBERP</a></p>
-    <h2>Technical skills</h2><dl><dt>Database architecture</dt><dd>SQL Server, Azure SQL, Azure SQL Managed Instance, Always On Availability Groups, Windows Server Failover Clustering, performance tuning, and backup and recovery.</dd><dt>Data engineering and reporting</dt><dd>Azure Data Factory, Azure Synapse, Azure Data Lake, ETL/ELT, data modeling, data validation, SSIS, SSRS, and Power BI.</dd><dt>ERP and integration</dt><dd>Dynamics 365 Finance &amp; Operations, Field Service, Dynamics GP, Dataverse, REST, OData, source-to-target mapping, reconciliation, and interface monitoring.</dd><dt>Software and automation</dt><dd>More than 13 years of PowerShell engineering. PowerShell 7+, C#, T-SQL, SQLite, reusable modules, configuration management, and structured logging.</dd><dt>Engineering delivery</dt><dd>Git, GitHub Actions, Azure DevOps, Pester, PSScriptAnalyzer, CI/CD, automated quality gates, architecture decision records, and release governance.</dd></dl>
-    <h2>Earlier experience</h2><p>Developed and supported SQL Server databases, software, reporting, automation, and infrastructure across manufacturing, engineering, construction, and commercial organizations.</p></div></div></main>
-<footer><div class="wrap foot"><p>© 2025 MrBussey Consulting LLC</p><div><a href="mailto:Richard@MrBussey.com">Email</a><a href="https://www.linkedin.com/in/misterbussey">LinkedIn</a><a href="../files/index.html">Download CV</a></div></div></footer></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About &amp; Experience | MrBussey Consulting</title>
+    <meta
+      name="description"
+      content="Richard K Bussey’s recent architecture, integration, data platform, and automation experience."
+    />
+    <link rel="canonical" href="https://www.mrbussey.com/about/" />
+    <link rel="icon" href="../assets/favicon.png" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../assets/mrb-logo.svg"
+            alt=""
+            width="2022"
+            height="778"
+          /><span>MrBussey<small>Consulting LLC</small></span></a
+        >
+        <nav aria-label="Main navigation">
+          <a href="../six-pillars/index.html">Services</a
+          ><a href="../projects/index.html">Projects</a
+          ><a href="../sql-data-platforms/index.html">Data platforms</a
+          ><a href="../about/index.html" aria-current="page">Experience</a
+          ><a href="../contact/index.html">Contact</a>
+        </nav>
+        <a class="nav-cv" href="../files/index.html">CV</a>
+      </div>
+    </header>
+    <main id="content">
+      <section class="page-head">
+        <div class="wrap">
+          <h1>About &amp; Experience</h1>
+          <p class="lead">Richard K Bussey · Senior Technology Architect</p>
+        </div>
+      </section>
+      <div class="wrap section">
+        <div class="split intro">
+          <div>
+            <h2>Architecture and hands-on engineering</h2>
+            <p>
+              I design and modernize enterprise data platforms, databases,
+              integrations, and applications. I work with finance, operations,
+              IT, and implementation teams from requirements and design through
+              deployment and production support.
+            </p>
+            <p>
+              Based in the Cincinnati area and open to remote work. U.S. Marine
+              Corps veteran, honorably discharged.
+            </p>
+            <div class="actions">
+              <a
+                class="button"
+                href="../assets/richard-k-bussey-cv.pdf"
+                download
+                >Download CV (PDF)</a
+              ><a
+                class="button secondary"
+                href="https://www.linkedin.com/in/misterbussey"
+                >LinkedIn</a
+              >
+            </div>
+          </div>
+          <img
+            class="portrait"
+            src="../assets/portrait.jpg"
+            alt="Richard K Bussey in a dark suit and white tie"
+            width="800"
+            height="875"
+          />
+        </div>
+        <div class="reading">
+          <h2>Recent enterprise experience</h2>
+          <article class="experience-role">
+            <h3>Telgian Corporation</h3>
+            <p class="project-name">
+              Senior Solutions Architect | Enterprise Integration Lead
+            </p>
+            <p class="date">September 2022 – October 2025</p>
+            <p>
+              Provided solution architecture and integration leadership during
+              the transition from Dynamics AX 2012 R2 to Dynamics 365 Finance
+              &amp; Operations and Field Service.
+            </p>
+            <ul>
+              <li>
+                Owned integrations from requirements and source-to-target
+                mapping through testing, deployment, monitoring, and production
+                support. Connected Dynamics 365, Dataverse, Paycom, OptimoRoute,
+                and Deltek Vision using C#, PowerShell, REST, OData, and T-SQL.
+              </li>
+              <li>
+                Built ETL/ELT workflows with validation, reconciliation, and
+                exception handling for finance, operations, workforce, and
+                field-service data.
+              </li>
+              <li>
+                Built reusable PowerShell modules and workflow automations that
+                reduced recurring operational effort by more than 10 hours per
+                week.
+              </li>
+              <li>
+                Supported multi-terabyte SQL Server environments serving more
+                than 300 users, including query tuning, troubleshooting, and
+                senior production escalation.
+              </li>
+            </ul>
+          </article>
+          <article class="experience-role">
+            <h3>AtriCure, Inc.</h3>
+            <p class="project-name">
+              Senior Enterprise Applications Engineer / Database Architect
+            </p>
+            <p class="date">September 2013 – July 2022</p>
+            <p>
+              Designed and supported SQL Server, ERP, integration, and reporting
+              platforms for a medical-device manufacturer.
+            </p>
+            <ul>
+              <li>
+                Designed a SQL Server Always On architecture across three data
+                centers, with two readable secondary replicas supporting
+                reporting, high availability, and disaster recovery.
+              </li>
+              <li>
+                Migrated Dynamics GP database workloads from on-premises SQL
+                Server to Azure SQL Managed Instance using native backup and
+                restore.
+              </li>
+              <li>
+                Designed data movement and reporting solutions using Azure SQL,
+                Azure Data Factory, SSIS, Power BI, and SSRS.
+              </li>
+              <li>
+                Supported ERP upgrades and Tier 3 production issues, including
+                query and execution-plan analysis, indexing, capacity planning,
+                and recovery procedures.
+              </li>
+            </ul>
+          </article>
+          <h2>Independent software engineering</h2>
+          <h3>Enterprise PowerShell Automation Framework (EPAF)</h3>
+          <p class="date">2012 – Present</p>
+          <p>
+            Creator, principal architect, and lead developer. I’ve developed
+            reusable PowerShell components, automated testing, documentation,
+            and release governance for a modular automation framework.
+          </p>
+          <p>
+            <a href="../projects/index.html#epaf">Explore EPAF</a> ·
+            <a href="../epaf-reference/index.html"
+              >Read the technical reference</a
+            >
+          </p>
+          <h3>MrBERP</h3>
+          <p class="date">2026 – Present</p>
+          <p>
+            Creator, product architect, and lead developer of a modular ERP and
+            CRM application in active development. The project uses PowerShell,
+            Pode, and SQLite. The CV records a release quality gate with 208
+            passing Pester tests.
+          </p>
+          <p><a href="../projects/index.html#mrberp">Explore MrBERP</a></p>
+          <h2>Technical skills</h2>
+          <dl>
+            <dt>Database architecture</dt>
+            <dd>
+              SQL Server, Azure SQL, Azure SQL Managed Instance, Always On
+              Availability Groups, Windows Server Failover Clustering,
+              performance tuning, and backup and recovery.
+            </dd>
+            <dt>Data engineering and reporting</dt>
+            <dd>
+              Azure Data Factory, Azure Synapse, Azure Data Lake, ETL/ELT, data
+              modeling, data validation, SSIS, SSRS, and Power BI.
+            </dd>
+            <dt>ERP and integration</dt>
+            <dd>
+              Dynamics 365 Finance &amp; Operations, Field Service, Dynamics GP,
+              Dataverse, REST, OData, source-to-target mapping, reconciliation,
+              and interface monitoring.
+            </dd>
+            <dt>Software and automation</dt>
+            <dd>
+              More than 13 years of PowerShell engineering. PowerShell 7+, C#,
+              T-SQL, SQLite, reusable modules, configuration management, and
+              structured logging.
+            </dd>
+            <dt>Engineering delivery</dt>
+            <dd>
+              Git, GitHub Actions, Azure DevOps, Pester, PSScriptAnalyzer,
+              CI/CD, automated quality gates, architecture decision records, and
+              release governance.
+            </dd>
+          </dl>
+          <h2>Earlier experience</h2>
+          <p>
+            Developed and supported SQL Server databases, software, reporting,
+            automation, and infrastructure across manufacturing, engineering,
+            construction, and commercial organizations.
+          </p>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <p>© 2025 MrBussey Consulting LLC</p>
+        <div>
+          <a href="mailto:Richard@MrBussey.com">Email</a
+          ><a href="https://www.linkedin.com/in/misterbussey">LinkedIn</a
+          ><a href="../files/index.html">Download CV</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
