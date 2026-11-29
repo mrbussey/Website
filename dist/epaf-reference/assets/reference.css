@@ -63,3 +63,26 @@
   .reference > header, .reference > footer, .reference-bar, .reference #nav, .reference .page-links, .reference button { display: none !important; }
   .reference .reference-layout { display: block; width: 100%; padding: 0; }
 }
+
+/* EPAF draft watermark: screen and printed documentation. */
+.reference-content { position: relative; isolation: isolate; }
+.reference-content::before {
+  content: "DRAFT";
+  position: fixed;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%) rotate(-35deg);
+  font-family: Arial, sans-serif;
+  font-size: clamp(3rem, 16vw, 18rem);
+  font-weight: 900; letter-spacing: .12em;
+  color: rgba(128, 128, 128, .12);
+  white-space: nowrap; pointer-events: none; user-select: none;
+  z-index: -1;
+}
+@media print {
+  .reference-content::before {
+    font-size: 100pt;
+    color: rgba(128, 128, 128, .18);
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
