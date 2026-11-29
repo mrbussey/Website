@@ -11,18 +11,18 @@ const pages = new Map();
 const nav = [['six-pillars', 'Services'], ['projects', 'Projects'], ['sql-data-platforms', 'Data platforms'], ['about', 'Experience'], ['contact', 'Contact']];
 const pillars = [
   ['Smart Workflow Automation', 'smart-workflow-automation', 'Automate repetitive work with PowerShell, C#, and Power Automate.'],
-  ['Instant Insight Reporting', 'instant-insight-reporting-1', 'Connect data sources and deliver decision-ready Power BI reports and dashboards.'],
-  ['Precision Data Integrity', 'precision-data-integrity-1', 'Validate, deduplicate, and standardize data to support dependable reporting and audits.'],
-  ['Seamless System Sync', 'seamless-system-sync-1', 'Connect ERP, CRM, payroll, scheduling, and other business systems.'],
-  ['Scalable Data Foundations', 'scalable-data-foundations-1', 'Build secure, supportable cloud and on-premises data platforms.'],
-  ['High-Speed Custom Tooling', 'high-speed-custom-tooling-1', 'Build lightweight tools for batch processing, reporting, and operational workflows.'],
+  ['Instant Insight Reporting', 'instant-insight-reporting', 'Connect data sources and deliver decision-ready Power BI reports and dashboards.'],
+  ['Precision Data Integrity', 'precision-data-integrity', 'Validate, deduplicate, and standardize data to support dependable reporting and audits.'],
+  ['Seamless System Sync', 'seamless-system-sync', 'Connect ERP, CRM, payroll, scheduling, and other business systems.'],
+  ['Scalable Data Foundations', 'scalable-data-foundations', 'Build secure, supportable cloud and on-premises data platforms.'],
+  ['High-Speed Custom Tooling', 'high-speed-custom-tooling', 'Build lightweight tools for batch processing, reporting, and operational workflows.'],
 ];
 const escape = (value) => value.replace(/[&<>"']/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
 const paragraph = (value) => '<p>' + escape(value) + '</p>';
 const title = (value) => '<h2>' + escape(value) + '</h2>';
 const url = (prefix, path = '') => prefix + (path ? path + '/' : '') + 'index.html';
 const button = (href, label, secondary = false) => '<a class="button' + (secondary ? ' secondary' : '') + '" href="' + href + '">' + label + '</a>';
-const portrait = (prefix) => '<img class="portrait" src="' + prefix + 'assets/portrait.jpg" alt="Richard K. Bussey in a dark suit and white tie" width="800" height="875">';
+const portrait = (prefix) => '<img class="portrait" src="' + prefix + 'assets/portrait.jpg" alt="Richard K Bussey in a dark suit and white tie" width="800" height="875">';
 const photos = ['workflow', 'reporting', 'integrity', 'integration', 'foundations', 'tooling'];
 const groups = [
   ['Reduce manual work', 'Automate repetitive processes and give teams purpose-built tools.', [0, 5]],
@@ -42,13 +42,13 @@ const projectCards = (p) => `
     <article class="card"><p class="eyebrow">ERP application</p><h3>MrBERP</h3><p>A PowerShell, Pode, and SQLite application in development around purchasing, inventory, manufacturing, and sales for a jewelry-business workflow.</p><a href="${url(p, 'projects')}#mrberp">Explore MrBERP</a></article>
   </div>`;
 pages.set('', {
-  name: 'Richard K. Bussey', description: 'Senior data and integration engineer specializing in SQL Server, Azure data platforms, and operational automation.',
+  name: 'Richard K Bussey', description: 'Senior data and integration engineer specializing in SQL Server, Azure data platforms, and operational automation.',
   body: (p) => `
     <section class="hero"><div class="hero-inner wrap">
-      <div class="hero-copy"><p class="eyebrow">Richard K. Bussey</p><h1>Data &amp; integration engineering</h1>
+      <div class="hero-copy"><p class="eyebrow">Richard K Bussey</p><h1>Data &amp; Integration Engineering</h1>
       <p class="lead">I build reliable data integrations, automate operational workflows, and support enterprise SQL Server and Azure environments.</p>
       <div class="actions">${button(url(p, 'six-pillars'), 'Explore services')}${button(url(p, 'contact'), 'Get in touch', true)}</div></div>
-      <figure>${portrait(p)}<figcaption>Richard K. Bussey <span>Senior Data &amp; Integration Engineer</span></figcaption></figure>
+      <figure>${portrait(p)}<figcaption>Richard K Bussey <span>Senior Data &amp; Integration Engineer</span></figcaption></figure>
     </div></section>
     <section class="wrap section services"><div class="section-head"><p class="eyebrow">Services</p><h2>Six Pillars to Success™</h2><p>Start with the problem you need to solve.</p></div>${groupCards(p)}</section>
     <section class="band"><div class="wrap section"><div class="section-head"><h2>Selected engineering projects</h2><p>Two projects in active development.</p></div>${projectCards(p)}</div></section>
@@ -74,8 +74,8 @@ const experience = data.experience.map(({ employer, title, dates, summary, highl
 const skills = data.skills.map(([name, summary]) => '<dt>' + escape(name) + '</dt><dd>' + escape(summary) + '</dd>').join('');
 
 pages.set('about', {
-  name: 'About & Experience', description: 'Richard K. Bussey’s recent architecture, integration, data platform, and automation experience.',
-  body: (p) => articles('About & Experience', 'Richard K. Bussey · Senior Technology Architect',
+  name: 'About & Experience', description: 'Richard K Bussey’s recent architecture, integration, data platform, and automation experience.',
+  body: (p) => articles('About & Experience', 'Richard K Bussey · Senior Technology Architect',
     `<div class="split intro"><div><h2>Architecture and hands-on engineering</h2>
     <p>I design and modernize enterprise data platforms, databases, integrations, and applications. I work with finance, operations, IT, and implementation teams from requirements and design through deployment and production support.</p>
     <p>Based in the Cincinnati area and open to remote work. U.S. Marine Corps veteran, honorably discharged.</p>
@@ -93,7 +93,7 @@ pages.set('about', {
 });
 
 pages.set('projects', {
-  name: 'Projects', description: 'Engineering projects by Richard K. Bussey, including EPAF and MrBERP.',
+  name: 'Projects', description: 'Engineering projects by Richard K Bussey, including EPAF and MrBERP.',
   body: (p) => articles('Selected engineering projects', 'Automation architecture and connected business workflows.',
     reading(`<article id="epaf"><p class="eyebrow">In active development</p><h2>EPAF</h2><p class="project-name">PowerShell Automation Framework</p>
     <p>Automation often starts with individual scripts. As those scripts grow, consistent execution, testing, maintenance, and release management take more effort. EPAF brings structure to that work through reusable components, explicit interfaces, controlled execution, and documented engineering decisions.</p>
@@ -142,14 +142,14 @@ pillars.forEach(([name, slug, intro], index) => pages.set(slug, {
     <div class="actions">${button(url(p, 'contact'), 'Discuss your needs')}<a href="${url(p, 'six-pillars')}">View all six pillars</a></div></div>`
 }));
 pages.set('contact', {
-  name: 'Contact', description: 'Contact Richard K. Bussey or schedule a meeting to discuss data engineering and integration work.',
+  name: 'Contact', description: 'Contact Richard K Bussey or schedule a meeting to discuss data engineering and integration work.',
   body: () => articles('Contact Richard', 'Let’s talk about your team’s data, integration, or automation needs.',
     '<div class="grid two"><section class="card"><h2>Send a message</h2><p>Include a short description of the opportunity. You can attach a job description or project brief in your email app.</p><p><a href="' + email + '">Richard@MrBussey.com</a><br><a href="tel:+15133415681">(513) 341-5681</a></p>' + button(email, 'Email Richard') + '</section><section class="card"><h2>Schedule a meeting</h2><p>Choose a time through HubSpot Meetings or connect on LinkedIn.</p><div class="actions">' + button(meeting, 'Book a meeting') + button(linkedin, 'LinkedIn', true) + '</div></section></div>')
 });
 pages.set('files', {
-  name: 'Download CV', description: 'Download the comprehensive CV of Richard K. Bussey as a PDF.',
-  body: (p) => articles('Download CV', 'Richard K. Bussey · Senior Technology Architect',
-    reading('<div class="card"><h2>Richard K. Bussey’s comprehensive CV</h2><p>Enterprise architecture, database engineering, integrations, ERP, automation, and independent software projects.</p><div class="actions"><a class="button" href="' + p + cvPath + '" download>Download CV (PDF)</a><a href="' + p + cvPath + '">Open PDF in browser</a><a href="' + url(p, 'about') + '">View experience</a></div></div>'))
+  name: 'Download CV', description: 'Download the comprehensive CV of Richard K Bussey as a PDF.',
+  body: (p) => articles('Download CV', 'Richard K Bussey · Senior Technology Architect',
+    reading('<div class="card"><h2>Richard K Bussey’s comprehensive CV</h2><p>Enterprise architecture, database engineering, integrations, ERP, automation, and independent software projects.</p><div class="actions"><a class="button" href="' + p + cvPath + '" download>Download CV (PDF)</a><a href="' + p + cvPath + '">Open PDF in browser</a><a href="' + url(p, 'about') + '">View experience</a></div></div>'))
 });
 
 const siteHeader = (prefix, active) => `<header><div class="wrap top"><a class="brand" href="${url(prefix)}"><img src="${prefix}assets/mrb-logo.svg" alt="" width="2022" height="778"><span>MrBussey<small>Consulting LLC</small></span></a>
@@ -221,15 +221,6 @@ for (const [slug, page] of pages) {
   await mkdir(folder, { recursive: true });
   await writeFile(join(folder, 'index.html'), document(slug, page, slug ? '../' : './'));
 }
-const aliases = { 'six-pillars™': 'six-pillars', 'sql-&-data-platforms': 'sql-data-platforms', 'instant-insight-reporting': 'instant-insight-reporting-1', 'ols/products': '' };
-for (const [slug, target] of Object.entries(aliases)) {
-  const folder = join(output, slug);
-  await mkdir(folder, { recursive: true });
-  const destination = url('../'.repeat(slug.split('/').length), target);
-  const canonicalPath = target ? target + '/' : '';
-  await writeFile(join(folder, 'index.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escape(pages.get(target).name)}</title><link rel="canonical" href="${origin}/${canonicalPath}"><meta http-equiv="refresh" content="0;url=${destination}"></head><body><p><a href="${destination}">Continue to ${escape(pages.get(target).name)}</a></p></body></html>\n`);
-}
-await writeFile(join(output, '_redirects'), Object.entries(aliases).map(([slug, target]) => '/' + encodeURI(slug) + ' /' + (target ? target + '/' : '') + ' 301!').join('\n').replace('/sql-&-data-platforms', '/sql-%26-data-platforms') + '\n');
 await writeFile(join(output, '404.html'), document('', {
   name: 'Page not found', description: 'Return to the MrBussey Consulting home page.',
   body: () => articles('Page not found', 'That address does not have a page.', button('/', 'Go to the homepage'))

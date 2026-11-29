@@ -1,0 +1,20 @@
+body::before {
+  content: "DRAFT";
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-35deg);
+  
+  /* Typography & Styling */
+  font-size: 12vw; /* Scales responsively with screen width */
+  font-weight: 800;
+  font-family: sans-serif;
+  letter-spacing: 0.1em;
+  color: rgba(0, 0, 0, 0.06); /* Very light gray/transparent */
+  
+  /* Positioning & Interactivity */
+  z-index: -1; /* Places it behind page content; use 9999 to float over opaque backgrounds */
+  pointer-events: none; /* Allows clicks to pass right through */
+  user-select: none; /* Prevents accidental text highlighting */
+  white-space: nowrap;
+}
