@@ -1,6 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Step 3 — Persistent agent instructions</title><link href="../assets/reference.css" rel="stylesheet"/></head><body data-page="epaf-with-ai/step-3-persistent-agent-instructions.html" data-root=".."><header><button aria-controls="nav" aria-expanded="true" id="toggle">☰ Navigation</button><img alt="MrB logo" class="brand-logo" src="../assets/MrB_logo_transparent.svg"/><strong>MrBussey Consulting LLC ·  EPAF</strong><button onclick="window.print()">Print</button></header><nav id="nav"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main><article><h2>3. EPAF with AI</h2><h3>Step 3 — Persistent agent instructions</h3><p>Use the approved workspace-local EPAF copy provisioned in Step 2 as the engineering authority, not the mutable central source. Record its release version and do not modify it without authorization.</p><pre># AGENTS.md (proposed baseline)
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Step 3 — Persistent agent instructions</title>
+    <link href="../assets/reference.css" rel="stylesheet" />
+  </head>
+  <body
+    data-page="epaf-with-ai/step-3-persistent-agent-instructions.html"
+    data-root=".."
+  >
+    <header>
+      <button aria-controls="nav" aria-expanded="true" id="toggle">
+        ☰ Navigation</button
+      ><img
+        alt="MrB logo"
+        class="brand-logo"
+        src="../assets/MrB_logo_transparent.svg"
+      /><strong>MrBussey Consulting LLC ·  EPAF</strong
+      ><button onclick="window.print()">Print</button>
+    </header>
+    <nav id="nav">
+      <input
+        aria-label="Search reference"
+        id="search"
+        placeholder="Search reference…"
+        type="search"
+      /><button id="expand">Expand all</button>
+      <button id="collapse">Collapse all</button>
+      <div id="links"></div>
+    </nav>
+    <main>
+      <article>
+        <h2>3. EPAF with AI</h2>
+        <h3>Step 3 — Persistent agent instructions</h3>
+        <p>
+          Use the approved workspace-local EPAF copy provisioned in Step 2 as
+          the engineering authority, not the mutable central source. Record its
+          release version and do not modify it without authorization.
+        </p>
+        <pre>
+# AGENTS.md (proposed baseline)
 Follow approved architecture, ADRs, contracts and governance.
 Reuse approved modules; do not duplicate framework functionality.
 Preserve PowerShell 7 cross-platform compatibility.
@@ -10,4 +51,32 @@ Run mandatory Quality Gates and isolated acceptance tests.
 Do not weaken controls or modify shared framework without authorization.
 Record actual progress and validation evidence.
 Stop for conflicts, architectural changes or expanded permissions.
-Do not access production, publish or deploy without authorization.</pre><section class="expanded-reference"><h3>Detailed reference</h3><p>The proposed AGENTS.md should establish architectural authority, requirement traceability, approved contracts, reuse, PowerShell 7 compatibility, version preservation, local dependency resolution, exclusion of build-only modules, isolated acceptance and mandatory Quality Gates. Require evidence, persistent progress and explicit escalation for architectural conflicts, missing permissions, policy exceptions or unavailable resources. Do not access secrets, publish or deploy without authorization. Repository instructions must be discoverable from the actual agent workspace.</p></section></article><div class="page-links"><a href="../index.html">Home</a> <a href="step-2-establish-workspace.html">Previous: Step 2 — Establish workspace</a> <a href="step-4-start-agent.html">Next: Step 4 — Start agent</a> </div><footer>EPAF Technical Reference · Offline reference</footer></main><script src="../assets/reference.js"></script></body></html>
+Do not access production, publish or deploy without authorization.</pre
+        >
+        <section class="expanded-reference">
+          <h3>Detailed reference</h3>
+          <p>
+            The proposed AGENTS.md should establish architectural authority,
+            requirement traceability, approved contracts, reuse, PowerShell 7
+            compatibility, version preservation, local dependency resolution,
+            exclusion of build-only modules, isolated acceptance and mandatory
+            Quality Gates. Require evidence, persistent progress and explicit
+            escalation for architectural conflicts, missing permissions, policy
+            exceptions or unavailable resources. Do not access secrets, publish
+            or deploy without authorization. Repository instructions must be
+            discoverable from the actual agent workspace.
+          </p>
+        </section>
+      </article>
+      <div class="page-links">
+        <a href="../index.html">Home</a>
+        <a href="step-2-establish-workspace.html"
+          >Previous: Step 2 — Establish workspace</a
+        >
+        <a href="step-4-start-agent.html">Next: Step 4 — Start agent</a>
+      </div>
+      <footer>EPAF Technical Reference · Offline reference</footer>
+    </main>
+    <script src="../assets/reference.js"></script>
+  </body>
+</html>

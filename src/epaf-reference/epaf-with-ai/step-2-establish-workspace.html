@@ -1,6 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Step 2 — Establish workspace</title><link href="../assets/reference.css" rel="stylesheet"/></head><body data-page="epaf-with-ai/step-2-establish-workspace.html" data-root=".."><header><button aria-controls="nav" aria-expanded="true" id="toggle">☰ Navigation</button><img alt="MrB logo" class="brand-logo" src="../assets/MrB_logo_transparent.svg"/><strong>MrBussey Consulting LLC ·  EPAF</strong><button onclick="window.print()">Print</button></header><nav id="nav"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main><article><h2>3. EPAF with AI</h2><h3>Step 2 — Establish workspace</h3><h4>Workspace provisioning — complete distribution</h4><p>Assume EPAF is functionally complete. Obtain the approved, versioned engineering distribution and copy it in its entirety into each workspace. Do not cherry-pick modules or copy a dirty source checkout. The source path below denotes a clean release distribution, not an arbitrary Git working tree. Exclude credentials, secrets, caches, temporary files and repository metadata from the approved distribution before copying. Preserve relative paths, versions and hidden engineering resources.</p><pre>Development/
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Step 2 — Establish workspace</title>
+    <link href="../assets/reference.css" rel="stylesheet" />
+  </head>
+  <body data-page="epaf-with-ai/step-2-establish-workspace.html" data-root="..">
+    <header>
+      <button aria-controls="nav" aria-expanded="true" id="toggle">
+        ☰ Navigation</button
+      ><img
+        alt="MrB logo"
+        class="brand-logo"
+        src="../assets/MrB_logo_transparent.svg"
+      /><strong>MrBussey Consulting LLC ·  EPAF</strong
+      ><button onclick="window.print()">Print</button>
+    </header>
+    <nav id="nav">
+      <input
+        aria-label="Search reference"
+        id="search"
+        placeholder="Search reference…"
+        type="search"
+      /><button id="expand">Expand all</button>
+      <button id="collapse">Collapse all</button>
+      <div id="links"></div>
+    </nav>
+    <main>
+      <article>
+        <h2>3. EPAF with AI</h2>
+        <h3>Step 2 — Establish workspace</h3>
+        <h4>Workspace provisioning — complete distribution</h4>
+        <p>
+          Assume EPAF is functionally complete. Obtain the approved, versioned
+          engineering distribution and copy it in its entirety into each
+          workspace. Do not cherry-pick modules or copy a dirty source checkout.
+          The source path below denotes a clean release distribution, not an
+          arbitrary Git working tree. Exclude credentials, secrets, caches,
+          temporary files and repository metadata from the approved distribution
+          before copying. Preserve relative paths, versions and hidden
+          engineering resources.
+        </p>
+        <pre>
+Development/
   EPAF/                         # approved engineering distribution
   Workspaces/
     DatabaseHealthMonitor/
@@ -8,7 +52,64 @@
       DatabaseHealthMonitor/    # generated product source
     D365DataQuality/
       EPAF/                     # independent engineering copy
-      D365DataQuality/          # generated product source</pre><table><thead><tr><th>Copy into workspace EPAF/</th><th>Include in deployed product</th></tr></thead><tbody><tr><td>Architecture documentation, ADRs, governance and standards</td><td>Engineering only</td></tr><tr><td>Shared framework modules and manifests</td><td>Required runtime modules only</td></tr><tr><td>Transitive dependencies and version metadata</td><td>Required runtime dependencies only</td></tr><tr><td>Configuration schemas, templates and interface contracts</td><td>Applicable runtime resources only</td></tr><tr><td>Product generator and scaffolding templates</td><td>Engineering only</td></tr><tr><td>Quality Gate, framework tests and test utilities</td><td>Engineering only</td></tr><tr><td>AI instructions and skills</td><td>Engineering only</td></tr><tr><td>Packaging and release tooling</td><td>Engineering only</td></tr><tr><td>Release manifest, version and integrity metadata</td><td>Product-specific release metadata only</td></tr></tbody></table><h4>Copy the distribution</h4><p>Run in PowerShell 7. Set the source and workspace paths for the approved release and intended product. Repeat for each workspace; do not overwrite an existing EPAF copy.</p><pre>$Source = Join-Path $HOME 'Development/EPAF'
+      D365DataQuality/          # generated product source</pre
+        >
+        <table>
+          <thead>
+            <tr>
+              <th>Copy into workspace EPAF/</th>
+              <th>Include in deployed product</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                Architecture documentation, ADRs, governance and standards
+              </td>
+              <td>Engineering only</td>
+            </tr>
+            <tr>
+              <td>Shared framework modules and manifests</td>
+              <td>Required runtime modules only</td>
+            </tr>
+            <tr>
+              <td>Transitive dependencies and version metadata</td>
+              <td>Required runtime dependencies only</td>
+            </tr>
+            <tr>
+              <td>Configuration schemas, templates and interface contracts</td>
+              <td>Applicable runtime resources only</td>
+            </tr>
+            <tr>
+              <td>Product generator and scaffolding templates</td>
+              <td>Engineering only</td>
+            </tr>
+            <tr>
+              <td>Quality Gate, framework tests and test utilities</td>
+              <td>Engineering only</td>
+            </tr>
+            <tr>
+              <td>AI instructions and skills</td>
+              <td>Engineering only</td>
+            </tr>
+            <tr>
+              <td>Packaging and release tooling</td>
+              <td>Engineering only</td>
+            </tr>
+            <tr>
+              <td>Release manifest, version and integrity metadata</td>
+              <td>Product-specific release metadata only</td>
+            </tr>
+          </tbody>
+        </table>
+        <h4>Copy the distribution</h4>
+        <p>
+          Run in PowerShell 7. Set the source and workspace paths for the
+          approved release and intended product. Repeat for each workspace; do
+          not overwrite an existing EPAF copy.
+        </p>
+        <pre>
+$Source = Join-Path $HOME 'Development/EPAF'
 $Workspace = Join-Path $HOME 'Development/Workspaces/DatabaseHealthMonitor'
 $Destination = Join-Path $Workspace 'EPAF'
 if (-not (Test-Path -LiteralPath $Source -PathType Container)) {
@@ -19,7 +120,18 @@ if (Test-Path -LiteralPath $Destination) {
 }
 New-Item -Path $Workspace -ItemType Directory -Force | Out-Null
 Copy-Item -LiteralPath $Source -Destination $Destination -Recurse -Force -ErrorAction Stop
-Set-Location -LiteralPath $Destination</pre><h4>Verify the copied files</h4><p>Verify the source release against its approved manifest or trusted checksums first. The following additional comparison checks file paths and SHA-256 content hashes against that source; it does not authenticate the source release or validate empty directories or filesystem permissions.</p><pre>function Get-DistributionInventory {
+Set-Location -LiteralPath $Destination</pre
+        >
+        <h4>Verify the copied files</h4>
+        <p>
+          Verify the source release against its approved manifest or trusted
+          checksums first. The following additional comparison checks file paths
+          and SHA-256 content hashes against that source; it does not
+          authenticate the source release or validate empty directories or
+          filesystem permissions.
+        </p>
+        <pre>
+function Get-DistributionInventory {
     param([Parameter(Mandatory)][string]$Root)
     Get-ChildItem -LiteralPath $Root -File -Recurse -Force | ForEach-Object {
         $Relative = [IO.Path]::GetRelativePath($Root, $_.FullName)
@@ -33,4 +145,62 @@ if ($Expected.Count -eq 0 -or $Actual.Count -eq 0) {
 }
 if (Compare-Object -ReferenceObject $Expected -DifferenceObject $Actual) {
     throw 'Workspace EPAF distribution differs from source.'
-}</pre><p>Record the approved release identifier, manifest or checksum evidence, workspace path and validation results in product engineering records. Verify module manifests, transitive dependencies, contracts, schemas, generator, Quality Gate, packaging and AI resources. Run the documented initialization and baseline validation from the workspace-local EPAF directory before generating the product.</p><h4>Engineering and runtime boundaries</h4><p>Use the pinned workspace copy for engineering. Generated products must bundle required runtime modules and all transitive dependencies at preserved versions, resolve them locally and exclude generator, framework tests, AI development tools and other engineering-only components. Targets do not require EPAF installed. Validate the package in isolation on supported Windows and Linux environments.</p><h4>Multiple workspaces and controlled upgrades</h4><p>Provision each workspace independently using the same procedure and its approved release. Never synchronize active copies automatically. For an upgrade, stage the new approved distribution separately, verify integrity and compatibility, retain the previous release for rollback, update the product dependency inventory, regenerate or migrate only as authorized, execute regression tests, Quality Gate and isolated acceptance, and record the approved change before replacing the pinned copy.</p><p><strong>Assumption:</strong> EPAF is complete as directed; component categories are required engineering resources, not verified repository directory names. Native release, generator and Quality Gate commands must be taken from the distribution documentation.</p><h4>AI access and discovery</h4><p>Start the agent from the individual workspace root. Grant read access to its EPAF copy and scoped write access to the product directory; protect EPAF from unauthorized edits. Explicitly direct the agent to the workspace-local governance, ADRs, contracts and skills. If the agent does not automatically discover nested skills or instructions, use its documented discovery or installation mechanism. Do not grant production or secret access.</p></article><div class="page-links"><a href="../index.html">Home</a> <a href="step-1-prepare-agent.html">Previous: Step 1 — Prepare agent</a> <a href="step-3-persistent-agent-instructions.html">Next: Step 3 — Persistent agent instructions</a> </div><footer>EPAF Technical Reference · Offline reference</footer></main><script src="../assets/reference.js"></script></body></html>
+}</pre
+        >
+        <p>
+          Record the approved release identifier, manifest or checksum evidence,
+          workspace path and validation results in product engineering records.
+          Verify module manifests, transitive dependencies, contracts, schemas,
+          generator, Quality Gate, packaging and AI resources. Run the
+          documented initialization and baseline validation from the
+          workspace-local EPAF directory before generating the product.
+        </p>
+        <h4>Engineering and runtime boundaries</h4>
+        <p>
+          Use the pinned workspace copy for engineering. Generated products must
+          bundle required runtime modules and all transitive dependencies at
+          preserved versions, resolve them locally and exclude generator,
+          framework tests, AI development tools and other engineering-only
+          components. Targets do not require EPAF installed. Validate the
+          package in isolation on supported Windows and Linux environments.
+        </p>
+        <h4>Multiple workspaces and controlled upgrades</h4>
+        <p>
+          Provision each workspace independently using the same procedure and
+          its approved release. Never synchronize active copies automatically.
+          For an upgrade, stage the new approved distribution separately, verify
+          integrity and compatibility, retain the previous release for rollback,
+          update the product dependency inventory, regenerate or migrate only as
+          authorized, execute regression tests, Quality Gate and isolated
+          acceptance, and record the approved change before replacing the pinned
+          copy.
+        </p>
+        <p>
+          <strong>Assumption:</strong> EPAF is complete as directed; component
+          categories are required engineering resources, not verified repository
+          directory names. Native release, generator and Quality Gate commands
+          must be taken from the distribution documentation.
+        </p>
+        <h4>AI access and discovery</h4>
+        <p>
+          Start the agent from the individual workspace root. Grant read access
+          to its EPAF copy and scoped write access to the product directory;
+          protect EPAF from unauthorized edits. Explicitly direct the agent to
+          the workspace-local governance, ADRs, contracts and skills. If the
+          agent does not automatically discover nested skills or instructions,
+          use its documented discovery or installation mechanism. Do not grant
+          production or secret access.
+        </p>
+      </article>
+      <div class="page-links">
+        <a href="../index.html">Home</a>
+        <a href="step-1-prepare-agent.html">Previous: Step 1 — Prepare agent</a>
+        <a href="step-3-persistent-agent-instructions.html"
+          >Next: Step 3 — Persistent agent instructions</a
+        >
+      </div>
+      <footer>EPAF Technical Reference · Offline reference</footer>
+    </main>
+    <script src="../assets/reference.js"></script>
+  </body>
+</html>

@@ -1,10 +1,132 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>When to use EPAF | MrBussey Consulting</title><link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../assets/reference.css"></head>
-<body class="reference" data-page="epaf-fundamentals/when-to-use-epaf.html" data-root=".."><a class="skip" href="#content">Skip to content</a>
-<header><div class="wrap top"><a class="brand" href="../../index.html"><img src="../../assets/mrb-logo.svg" alt="" width="2022" height="778"><span>MrBussey<small>Consulting LLC</small></span></a>
-<nav aria-label="Main navigation"><a href="../../six-pillars/index.html">Services</a><a href="../../projects/index.html" aria-current="page">Projects</a><a href="../../sql-data-platforms/index.html">Data platforms</a><a href="../../about/index.html">Experience</a><a href="../../contact/index.html">Contact</a></nav>
-<a class="nav-cv" href="../../files/index.html">CV</a></div></header>
-<div class="reference-bar"><div class="wrap reference-tools"><a href="../index.html">EPAF Technical Reference</a><div><button type="button" aria-controls="nav" aria-expanded="true" id="toggle">Contents</button><button type="button" onclick="window.print()">Print</button></div></div></div>
-<div class="wrap reference-layout"><nav id="nav" aria-label="EPAF reference contents"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main id="content" class="reference-content"><article><p class="reference-chapter">1. EPAF fundamentals</p><h1>When to use EPAF</h1><p>Use it when recurring execution, security, auditability, multiple environments, maintainability, reuse, independent releases or operational criticality justify a framework. Prefer native platform features or simple scripts for disposable tasks. Evaluate alternatives for hard real-time, specialized high-performance or non-PowerShell workloads.</p><section class="expanded-reference"><h3>Detailed reference</h3><h4>Decision criteria</h4><p>Use EPAF for recurring, business-critical, auditable, secure, multi-environment or cross-platform automation; products shared across teams; independently released tools; integrations and API-enabled automation; and AI-assisted development where explicit governance is important. A one-off task or disposable script generally does not justify framework overhead. Existing native functionality may be more economical. Hard real-time, specialized high-performance computing or workloads unsuited to PowerShell require other technologies.</p><h4>Practical applications</h4><p>Database: backup validation, health monitoring, migration, security and maintenance. Data: ingestion, transformation, quality, reconciliation and integration. D365 F&amp;O/SCM: master-data validation, inventory reconciliation, integration monitoring, environment health, configuration comparison, migration regression and operational reporting. Infrastructure: Azure inventory, provisioning, drift, compliance and disaster recovery. DevOps: packaging, release validation, dependency management and quality checks.</p><h4>Incremental adoption</h4><p>Retain stable simple scripts where appropriate. Prioritize critical, duplicated or difficult-to-maintain automation. Consolidate shared capabilities instead of rewriting every workload. Integrate non-PowerShell components through supported interfaces. Establish governance before increasing AI autonomy.</p></section></article><div class="page-links"><a href="../index.html">Home</a> <a href="why-use-epaf.html">Previous: Why use EPAF?</a> <a href="technology-relationships.html">Next: Technology relationships</a> </div></main></div>
-<footer><div class="wrap foot"><p>© 2025 MrBussey Consulting LLC</p><div><a href="mailto:Richard@MrBussey.com">Email</a><a href="https://www.linkedin.com/in/misterbussey">LinkedIn</a><a href="../../files/index.html">Download CV</a></div></div></footer><script src="../assets/reference.js"></script></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>When to use EPAF | MrBussey Consulting</title>
+    <link rel="icon" href="../../assets/favicon.png" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../assets/reference.css" />
+  </head>
+  <body
+    class="reference"
+    data-page="epaf-fundamentals/when-to-use-epaf.html"
+    data-root=".."
+  >
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="../../index.html"
+          ><img
+            src="../../assets/mrb-logo.svg"
+            alt=""
+            width="2022"
+            height="778"
+          /><span>MrBussey<small>Consulting LLC</small></span></a
+        >
+        <nav aria-label="Main navigation">
+          <a href="../../six-pillars/index.html">Services</a
+          ><a href="../../projects/index.html" aria-current="page">Projects</a
+          ><a href="../../sql-data-platforms/index.html">Data platforms</a
+          ><a href="../../about/index.html">Experience</a
+          ><a href="../../contact/index.html">Contact</a>
+        </nav>
+        <a class="nav-cv" href="../../files/index.html">CV</a>
+      </div>
+    </header>
+    <div class="reference-bar">
+      <div class="wrap reference-tools">
+        <a href="../index.html">EPAF Technical Reference</a>
+        <div>
+          <button
+            type="button"
+            aria-controls="nav"
+            aria-expanded="true"
+            id="toggle"
+          >
+            Contents</button
+          ><button type="button" onclick="window.print()">Print</button>
+        </div>
+      </div>
+    </div>
+    <div class="wrap reference-layout">
+      <nav id="nav" aria-label="EPAF reference contents">
+        <input
+          aria-label="Search reference"
+          id="search"
+          placeholder="Search reference…"
+          type="search"
+        /><button id="expand">Expand all</button>
+        <button id="collapse">Collapse all</button>
+        <div id="links"></div>
+      </nav>
+      <main id="content" class="reference-content">
+        <article>
+          <p class="reference-chapter">1. EPAF fundamentals</p>
+          <h1>When to use EPAF</h1>
+          <p>
+            Use it when recurring execution, security, auditability, multiple
+            environments, maintainability, reuse, independent releases or
+            operational criticality justify a framework. Prefer native platform
+            features or simple scripts for disposable tasks. Evaluate
+            alternatives for hard real-time, specialized high-performance or
+            non-PowerShell workloads.
+          </p>
+          <section class="expanded-reference">
+            <h3>Detailed reference</h3>
+            <h4>Decision criteria</h4>
+            <p>
+              Use EPAF for recurring, business-critical, auditable, secure,
+              multi-environment or cross-platform automation; products shared
+              across teams; independently released tools; integrations and
+              API-enabled automation; and AI-assisted development where explicit
+              governance is important. A one-off task or disposable script
+              generally does not justify framework overhead. Existing native
+              functionality may be more economical. Hard real-time, specialized
+              high-performance computing or workloads unsuited to PowerShell
+              require other technologies.
+            </p>
+            <h4>Practical applications</h4>
+            <p>
+              Database: backup validation, health monitoring, migration,
+              security and maintenance. Data: ingestion, transformation,
+              quality, reconciliation and integration. D365 F&amp;O/SCM:
+              master-data validation, inventory reconciliation, integration
+              monitoring, environment health, configuration comparison,
+              migration regression and operational reporting. Infrastructure:
+              Azure inventory, provisioning, drift, compliance and disaster
+              recovery. DevOps: packaging, release validation, dependency
+              management and quality checks.
+            </p>
+            <h4>Incremental adoption</h4>
+            <p>
+              Retain stable simple scripts where appropriate. Prioritize
+              critical, duplicated or difficult-to-maintain automation.
+              Consolidate shared capabilities instead of rewriting every
+              workload. Integrate non-PowerShell components through supported
+              interfaces. Establish governance before increasing AI autonomy.
+            </p>
+          </section>
+        </article>
+        <div class="page-links">
+          <a href="../index.html">Home</a>
+          <a href="why-use-epaf.html">Previous: Why use EPAF?</a>
+          <a href="technology-relationships.html"
+            >Next: Technology relationships</a
+          >
+        </div>
+      </main>
+    </div>
+    <footer>
+      <div class="wrap foot">
+        <p>© 2025 MrBussey Consulting LLC</p>
+        <div>
+          <a href="mailto:Richard@MrBussey.com">Email</a
+          ><a href="https://www.linkedin.com/in/misterbussey">LinkedIn</a
+          ><a href="../../files/index.html">Download CV</a>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/reference.js"></script>
+  </body>
+</html>

@@ -1,3 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Step 16 — Proposed reusable skills and MCP</title><link href="../assets/reference.css" rel="stylesheet"/></head><body data-page="epaf-with-ai/step-16-proposed-reusable-skills-and-mcp.html" data-root=".."><header><button aria-controls="nav" aria-expanded="true" id="toggle">☰ Navigation</button><img alt="MrB logo" class="brand-logo" src="../assets/MrB_logo_transparent.svg"/><strong>MrBussey Consulting LLC ·  EPAF</strong><button onclick="window.print()">Print</button></header><nav id="nav"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main><article><h2>3. EPAF with AI</h2><h3>Step 16 — Proposed reusable skills and MCP</h3><p>Proposed skills: epaf-discover, epaf-design, epaf-generate, epaf-develop, epaf-extend, epaf-review, epaf-test, epaf-quality-gate, epaf-document, epaf-package, epaf-release, epaf-resume. Ensure skills are discoverable in the actual agent workspace.</p><p>Future MCP tools could expose module inventory, contracts, dependency resolution, configuration validation, generation, governance, Quality Gate results and packaging. Optional provider-agnostic runtime AI adapters would require structured output validation, auditing and token tracking. These are proposals, not verified features.</p><section class="expanded-reference"><h3>Detailed reference</h3><h4>Proposed integration architecture</h4><p>Reusable skills could live under EPAF/.agents/skills/&lt;name&gt;/SKILL.md. Separate product workspaces may not discover these automatically; install, copy, link or invoke them through an approved mechanism. Example invocation: $epaf-generate (illustrative).</p><p>Potential MCP interfaces: epaf_list_modules, epaf_get_module_contract, epaf_resolve_dependencies, epaf_validate_configuration, epaf_generate_product, epaf_get_governance_rules, epaf_invoke_quality_gate, epaf_get_validation_results and epaf_package_product.</p><h4>Maturity sequence</h4><p>1. Authoritative repository documentation and agent instructions.</p><p>2. Discoverable contracts and reusable skills.</p><p>3. Generator and deterministic Quality Gate integration.</p><p>4. Bounded autonomous engineering and persistent recovery state.</p><p>5. Optional multi-agent orchestration.</p><p>6. Optional MCP exposure.</p><p>7. Optional runtime AI capabilities.</p><p>AI-ready before AI-powered. These are proposed extensions, not approved or verified implementation.</p></section></article><div class="page-links"><a href="../index.html">Home</a> <a href="step-15-routine-maintenance.html">Previous: Step 15 — Routine maintenance</a> <a href="conventional-versus-ai-assisted-engineering.html">Next: Conventional versus AI-assisted engineering</a> </div><footer>EPAF Technical Reference · Offline reference</footer></main><script src="../assets/reference.js"></script></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Step 16 — Proposed reusable skills and MCP</title>
+    <link href="../assets/reference.css" rel="stylesheet" />
+  </head>
+  <body
+    data-page="epaf-with-ai/step-16-proposed-reusable-skills-and-mcp.html"
+    data-root=".."
+  >
+    <header>
+      <button aria-controls="nav" aria-expanded="true" id="toggle">
+        ☰ Navigation</button
+      ><img
+        alt="MrB logo"
+        class="brand-logo"
+        src="../assets/MrB_logo_transparent.svg"
+      /><strong>MrBussey Consulting LLC ·  EPAF</strong
+      ><button onclick="window.print()">Print</button>
+    </header>
+    <nav id="nav">
+      <input
+        aria-label="Search reference"
+        id="search"
+        placeholder="Search reference…"
+        type="search"
+      /><button id="expand">Expand all</button>
+      <button id="collapse">Collapse all</button>
+      <div id="links"></div>
+    </nav>
+    <main>
+      <article>
+        <h2>3. EPAF with AI</h2>
+        <h3>Step 16 — Proposed reusable skills and MCP</h3>
+        <p>
+          Proposed skills: epaf-discover, epaf-design, epaf-generate,
+          epaf-develop, epaf-extend, epaf-review, epaf-test, epaf-quality-gate,
+          epaf-document, epaf-package, epaf-release, epaf-resume. Ensure skills
+          are discoverable in the actual agent workspace.
+        </p>
+        <p>
+          Future MCP tools could expose module inventory, contracts, dependency
+          resolution, configuration validation, generation, governance, Quality
+          Gate results and packaging. Optional provider-agnostic runtime AI
+          adapters would require structured output validation, auditing and
+          token tracking. These are proposals, not verified features.
+        </p>
+        <section class="expanded-reference">
+          <h3>Detailed reference</h3>
+          <h4>Proposed integration architecture</h4>
+          <p>
+            Reusable skills could live under
+            EPAF/.agents/skills/&lt;name&gt;/SKILL.md. Separate product
+            workspaces may not discover these automatically; install, copy, link
+            or invoke them through an approved mechanism. Example invocation:
+            $epaf-generate (illustrative).
+          </p>
+          <p>
+            Potential MCP interfaces: epaf_list_modules,
+            epaf_get_module_contract, epaf_resolve_dependencies,
+            epaf_validate_configuration, epaf_generate_product,
+            epaf_get_governance_rules, epaf_invoke_quality_gate,
+            epaf_get_validation_results and epaf_package_product.
+          </p>
+          <h4>Maturity sequence</h4>
+          <p>
+            1. Authoritative repository documentation and agent instructions.
+          </p>
+          <p>2. Discoverable contracts and reusable skills.</p>
+          <p>3. Generator and deterministic Quality Gate integration.</p>
+          <p>
+            4. Bounded autonomous engineering and persistent recovery state.
+          </p>
+          <p>5. Optional multi-agent orchestration.</p>
+          <p>6. Optional MCP exposure.</p>
+          <p>7. Optional runtime AI capabilities.</p>
+          <p>
+            AI-ready before AI-powered. These are proposed extensions, not
+            approved or verified implementation.
+          </p>
+        </section>
+      </article>
+      <div class="page-links">
+        <a href="../index.html">Home</a>
+        <a href="step-15-routine-maintenance.html"
+          >Previous: Step 15 — Routine maintenance</a
+        >
+        <a href="conventional-versus-ai-assisted-engineering.html"
+          >Next: Conventional versus AI-assisted engineering</a
+        >
+      </div>
+      <footer>EPAF Technical Reference · Offline reference</footer>
+    </main>
+    <script src="../assets/reference.js"></script>
+  </body>
+</html>

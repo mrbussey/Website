@@ -1,3 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Established architectural decisions</title><link href="../assets/reference.css" rel="stylesheet"/></head><body data-page="qualifications-and-verification/established-architectural-decisions.html" data-root=".."><header><button aria-controls="nav" aria-expanded="true" id="toggle">☰ Navigation</button><img alt="MrB logo" class="brand-logo" src="../assets/MrB_logo_transparent.svg"/><strong>MrBussey Consulting LLC ·  EPAF</strong><button onclick="window.print()">Print</button></header><nav id="nav"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main><article><h2>7. Qualifications and verification</h2><h3>Established architectural decisions</h3><p>PowerShell 7 cross-platform; bundle all required EPAF runtime modules and transitive dependencies; preserve versions; product-local resolution; exclude generator/build-only components; isolated Quality Gate without EPAF installed. Pode API wrapper agreed as an architectural option.</p><section class="expanded-reference"><h3>Detailed reference</h3><p>All required existing and new shared runtime modules, including transitive dependencies, must be copied or bundled into generated products. Target machines will not have EPAF installed. Preserve versions, resolve product-local modules, exclude generator/build-only components, support PowerShell 7 cross-platform and pass isolated Quality Gate tests without EPAF installed. Pode API wrapper is an agreed architectural option. These are established design decisions, not evidence of completed implementation.</p></section></article><div class="page-links"><a href="../index.html">Home</a> <a href="index.html">Previous: Overview</a> <a href="unverified-implementation-and-proposed-material.html">Next: Unverified implementation and proposed material</a> </div><footer>EPAF Technical Reference · Offline reference</footer></main><script src="../assets/reference.js"></script></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Established architectural decisions</title>
+    <link href="../assets/reference.css" rel="stylesheet" />
+  </head>
+  <body
+    data-page="qualifications-and-verification/established-architectural-decisions.html"
+    data-root=".."
+  >
+    <header>
+      <button aria-controls="nav" aria-expanded="true" id="toggle">
+        ☰ Navigation</button
+      ><img
+        alt="MrB logo"
+        class="brand-logo"
+        src="../assets/MrB_logo_transparent.svg"
+      /><strong>MrBussey Consulting LLC ·  EPAF</strong
+      ><button onclick="window.print()">Print</button>
+    </header>
+    <nav id="nav">
+      <input
+        aria-label="Search reference"
+        id="search"
+        placeholder="Search reference…"
+        type="search"
+      /><button id="expand">Expand all</button>
+      <button id="collapse">Collapse all</button>
+      <div id="links"></div>
+    </nav>
+    <main>
+      <article>
+        <h2>7. Qualifications and verification</h2>
+        <h3>Established architectural decisions</h3>
+        <p>
+          PowerShell 7 cross-platform; bundle all required EPAF runtime modules
+          and transitive dependencies; preserve versions; product-local
+          resolution; exclude generator/build-only components; isolated Quality
+          Gate without EPAF installed. Pode API wrapper agreed as an
+          architectural option.
+        </p>
+        <section class="expanded-reference">
+          <h3>Detailed reference</h3>
+          <p>
+            All required existing and new shared runtime modules, including
+            transitive dependencies, must be copied or bundled into generated
+            products. Target machines will not have EPAF installed. Preserve
+            versions, resolve product-local modules, exclude
+            generator/build-only components, support PowerShell 7 cross-platform
+            and pass isolated Quality Gate tests without EPAF installed. Pode
+            API wrapper is an agreed architectural option. These are established
+            design decisions, not evidence of completed implementation.
+          </p>
+        </section>
+      </article>
+      <div class="page-links">
+        <a href="../index.html">Home</a>
+        <a href="index.html">Previous: Overview</a>
+        <a href="unverified-implementation-and-proposed-material.html"
+          >Next: Unverified implementation and proposed material</a
+        >
+      </div>
+      <footer>EPAF Technical Reference · Offline reference</footer>
+    </main>
+    <script src="../assets/reference.js"></script>
+  </body>
+</html>

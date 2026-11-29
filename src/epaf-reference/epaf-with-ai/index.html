@@ -1,2 +1,164 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>3. EPAF with AI</title><link href="../assets/reference.css" rel="stylesheet"/></head><body data-page="epaf-with-ai/index.html" data-root=".."><header><button aria-controls="nav" aria-expanded="true" id="toggle">☰ Navigation</button><img alt="MrB logo" class="brand-logo" src="../assets/MrB_logo_transparent.svg"/><strong>MrBussey Consulting LLC ·  EPAF</strong><button onclick="window.print()">Print</button></header><nav id="nav"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main><article><h2>3. EPAF with AI</h2><p>Explains how AI can assist engineering within EPAF governance rather than replace architectural authority, deterministic testing or release approval. It distinguishes AI-assisted development from optional AI capabilities inside a generated product.</p><h3>Scope and contents</h3><p>The sixteen-step guide covers agent preparation, workspace separation, persistent instructions, discovery and requirements prompts, plan review, implementation authorization, engineering execution, Quality Gate remediation, independent review, packaging, evidence review, context recovery and maintenance. Proposed reusable skills and MCP interfaces illustrate possible future integration. A comparison with conventional engineering identifies the controls that remain unchanged.</p><h3>Intended audience</h3><p>Architects, developers and engineering leaders introducing coding agents into governed automation development.</p><h3>Expected outcomes</h3><p>Define an authorized AI engineering workflow with traceable requirements, controlled repository access, reusable instructions and independently verifiable acceptance evidence. AI acceleration does not confer authority to change governance or deploy to production.</p><h3>Section topics</h3><ul><li><a href="can-epaf-be-used-with-ai.html">Can EPAF be used with AI?</a></li><li><a href="governance-model.html">Governance model</a></li><li><a href="step-1-prepare-agent.html">Step 1 — Prepare agent</a></li><li><a href="step-2-establish-workspace.html">Step 2 — Establish workspace</a></li><li><a href="step-3-persistent-agent-instructions.html">Step 3 — Persistent agent instructions</a></li><li><a href="step-4-start-agent.html">Step 4 — Start agent</a></li><li><a href="step-5-discovery-prompt.html">Step 5 — Discovery prompt</a></li><li><a href="step-6-requirements-prompt.html">Step 6 — Requirements prompt</a></li><li><a href="step-7-review-plan.html">Step 7 — Review plan</a></li><li><a href="step-8-authorize-implementation.html">Step 8 — Authorize implementation</a></li><li><a href="step-9-execute-engineering-workflow.html">Step 9 — Execute engineering workflow</a></li><li><a href="step-10-quality-gate-prompt.html">Step 10 — Quality Gate prompt</a></li><li><a href="step-11-independent-review.html">Step 11 — Independent review</a></li><li><a href="step-12-package-and-validate.html">Step 12 — Package and validate</a></li><li><a href="step-13-review-deliverables.html">Step 13 — Review deliverables</a></li><li><a href="step-14-resume-after-context-compaction.html">Step 14 — Resume after context compaction</a></li><li><a href="step-15-routine-maintenance.html">Step 15 — Routine maintenance</a></li><li><a href="step-16-proposed-reusable-skills-and-mcp.html">Step 16 — Proposed reusable skills and MCP</a></li><li><a href="conventional-versus-ai-assisted-engineering.html">Conventional versus AI-assisted engineering</a></li></ul><h4>Workspace provisioning</h4><p>Step 2 provides the complete EPAF distribution inventory, PowerShell copy and integrity verification procedures, workspace layout and controlled upgrade requirements.</p></article><div class="page-links"><a href="../index.html">Home</a> <a href="../conventional-epaf-user-guide/step-16-maintain.html">Previous: Step 16 — Maintain</a> <a href="can-epaf-be-used-with-ai.html">Next: Can EPAF be used with AI?</a> </div><footer>EPAF Technical Reference · Offline reference</footer></main><script src="../assets/reference.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>3. EPAF with AI</title>
+    <link href="../assets/reference.css" rel="stylesheet" />
+  </head>
+  <body data-page="epaf-with-ai/index.html" data-root="..">
+    <header>
+      <button aria-controls="nav" aria-expanded="true" id="toggle">
+        ☰ Navigation</button
+      ><img
+        alt="MrB logo"
+        class="brand-logo"
+        src="../assets/MrB_logo_transparent.svg"
+      /><strong>MrBussey Consulting LLC ·  EPAF</strong
+      ><button onclick="window.print()">Print</button>
+    </header>
+    <nav id="nav">
+      <input
+        aria-label="Search reference"
+        id="search"
+        placeholder="Search reference…"
+        type="search"
+      /><button id="expand">Expand all</button>
+      <button id="collapse">Collapse all</button>
+      <div id="links"></div>
+    </nav>
+    <main>
+      <article>
+        <h2>3. EPAF with AI</h2>
+        <p>
+          Explains how AI can assist engineering within EPAF governance rather
+          than replace architectural authority, deterministic testing or release
+          approval. It distinguishes AI-assisted development from optional AI
+          capabilities inside a generated product.
+        </p>
+        <h3>Scope and contents</h3>
+        <p>
+          The sixteen-step guide covers agent preparation, workspace separation,
+          persistent instructions, discovery and requirements prompts, plan
+          review, implementation authorization, engineering execution, Quality
+          Gate remediation, independent review, packaging, evidence review,
+          context recovery and maintenance. Proposed reusable skills and MCP
+          interfaces illustrate possible future integration. A comparison with
+          conventional engineering identifies the controls that remain
+          unchanged.
+        </p>
+        <h3>Intended audience</h3>
+        <p>
+          Architects, developers and engineering leaders introducing coding
+          agents into governed automation development.
+        </p>
+        <h3>Expected outcomes</h3>
+        <p>
+          Define an authorized AI engineering workflow with traceable
+          requirements, controlled repository access, reusable instructions and
+          independently verifiable acceptance evidence. AI acceleration does not
+          confer authority to change governance or deploy to production.
+        </p>
+        <h3>Section topics</h3>
+        <ul>
+          <li>
+            <a href="can-epaf-be-used-with-ai.html"
+              >Can EPAF be used with AI?</a
+            >
+          </li>
+          <li><a href="governance-model.html">Governance model</a></li>
+          <li>
+            <a href="step-1-prepare-agent.html">Step 1 — Prepare agent</a>
+          </li>
+          <li>
+            <a href="step-2-establish-workspace.html"
+              >Step 2 — Establish workspace</a
+            >
+          </li>
+          <li>
+            <a href="step-3-persistent-agent-instructions.html"
+              >Step 3 — Persistent agent instructions</a
+            >
+          </li>
+          <li><a href="step-4-start-agent.html">Step 4 — Start agent</a></li>
+          <li>
+            <a href="step-5-discovery-prompt.html">Step 5 — Discovery prompt</a>
+          </li>
+          <li>
+            <a href="step-6-requirements-prompt.html"
+              >Step 6 — Requirements prompt</a
+            >
+          </li>
+          <li><a href="step-7-review-plan.html">Step 7 — Review plan</a></li>
+          <li>
+            <a href="step-8-authorize-implementation.html"
+              >Step 8 — Authorize implementation</a
+            >
+          </li>
+          <li>
+            <a href="step-9-execute-engineering-workflow.html"
+              >Step 9 — Execute engineering workflow</a
+            >
+          </li>
+          <li>
+            <a href="step-10-quality-gate-prompt.html"
+              >Step 10 — Quality Gate prompt</a
+            >
+          </li>
+          <li>
+            <a href="step-11-independent-review.html"
+              >Step 11 — Independent review</a
+            >
+          </li>
+          <li>
+            <a href="step-12-package-and-validate.html"
+              >Step 12 — Package and validate</a
+            >
+          </li>
+          <li>
+            <a href="step-13-review-deliverables.html"
+              >Step 13 — Review deliverables</a
+            >
+          </li>
+          <li>
+            <a href="step-14-resume-after-context-compaction.html"
+              >Step 14 — Resume after context compaction</a
+            >
+          </li>
+          <li>
+            <a href="step-15-routine-maintenance.html"
+              >Step 15 — Routine maintenance</a
+            >
+          </li>
+          <li>
+            <a href="step-16-proposed-reusable-skills-and-mcp.html"
+              >Step 16 — Proposed reusable skills and MCP</a
+            >
+          </li>
+          <li>
+            <a href="conventional-versus-ai-assisted-engineering.html"
+              >Conventional versus AI-assisted engineering</a
+            >
+          </li>
+        </ul>
+        <h4>Workspace provisioning</h4>
+        <p>
+          Step 2 provides the complete EPAF distribution inventory, PowerShell
+          copy and integrity verification procedures, workspace layout and
+          controlled upgrade requirements.
+        </p>
+      </article>
+      <div class="page-links">
+        <a href="../index.html">Home</a>
+        <a href="../conventional-epaf-user-guide/step-16-maintain.html"
+          >Previous: Step 16 — Maintain</a
+        >
+        <a href="can-epaf-be-used-with-ai.html"
+          >Next: Can EPAF be used with AI?</a
+        >
+      </div>
+      <footer>EPAF Technical Reference · Offline reference</footer>
+    </main>
+    <script src="../assets/reference.js"></script>
+  </body>
+</html>

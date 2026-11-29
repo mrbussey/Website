@@ -1,10 +1,183 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Enterprise ROI calculator | MrBussey Consulting</title><link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../assets/reference.css"></head>
-<body class="reference" data-page="enterprise-application-and-business-value/enterprise-roi-calculator.html" data-root=".."><a class="skip" href="#content">Skip to content</a>
-<header><div class="wrap top"><a class="brand" href="../../index.html"><img src="../../assets/mrb-logo.svg" alt="" width="2022" height="778"><span>MrBussey<small>Consulting LLC</small></span></a>
-<nav aria-label="Main navigation"><a href="../../six-pillars/index.html">Services</a><a href="../../projects/index.html" aria-current="page">Projects</a><a href="../../sql-data-platforms/index.html">Data platforms</a><a href="../../about/index.html">Experience</a><a href="../../contact/index.html">Contact</a></nav>
-<a class="nav-cv" href="../../files/index.html">CV</a></div></header>
-<div class="reference-bar"><div class="wrap reference-tools"><a href="../index.html">EPAF Technical Reference</a><div><button type="button" aria-controls="nav" aria-expanded="true" id="toggle">Contents</button><button type="button" onclick="window.print()">Print</button></div></div></div>
-<div class="wrap reference-layout"><nav id="nav" aria-label="EPAF reference contents"><input aria-label="Search reference" id="search" placeholder="Search reference…" type="search"/><button id="expand">Expand all</button> <button id="collapse">Collapse all</button><div id="links"></div></nav><main id="content" class="reference-content"><article><p class="reference-chapter">6. Enterprise application and business value</p><h1>Enterprise ROI calculator</h1><div class="calc" id="roi"><label>Annual baseline hours<input data-currency="0" max="50000" min="0" step="10" type="range" value="9360"/><output class="slider-value">9,360</output></label><label>Effort reduction %<input data-currency="0" max="100" min="0" step="5" type="range" value="40"/><output class="slider-value">40</output></label><label>Hourly cost<input data-currency="1" max="300" min="0" step="5" type="range" value="65"/><output class="slider-value">$65</output></label><label>Realizable capacity value %<input data-currency="0" max="100" min="0" step="5" type="range" value="75"/><output class="slider-value">75</output></label><label>Other annual benefits<input data-currency="1" max="250000" min="0" step="1000" type="range" value="25000"/><output class="slider-value">$25,000</output></label><label>Initial investment<input data-currency="1" max="1000000" min="0" step="5000" type="range" value="125000"/><output class="slider-value">$125,000</output></label><label>Annual maintenance<input data-currency="1" max="250000" min="0" step="1000" type="range" value="30000"/><output class="slider-value">$30,000</output></label><p class="result"></p><small>Undiscounted; assumes full benefits from year one, constant annual benefits and costs. Excludes taxes, financing and delays.</small></div><section class="expanded-reference"><h3>Detailed reference</h3><h4>Financial interpretation</h4><p>The model assumes annual baseline hours, percentage reduction, hourly cost, realization rate, other annual benefits, initial investment and annual maintenance. Realized labor value = baseline hours × reduction × hourly cost × realization rate. Annual net benefit = realized labor value + other benefits − maintenance. First-year net = annual net − initial investment. Simple payback = initial investment / annual net when positive. Three-year ROI = (3 × gross annual benefits − initial investment − 3 × maintenance) / (initial investment + 3 × maintenance). The model is undiscounted and assumes full annual benefits from year one. Recovered capacity is not necessarily cash savings; validate realization and avoid double counting.</p></section></article><div class="page-links"><a href="../index.html">Home</a> <a href="illustrative-operational-value.html">Previous: Illustrative operational value</a> <a href="risk-reduction-and-kpis.html">Next: Risk reduction and KPIs</a> </div></main></div>
-<footer><div class="wrap foot"><p>© 2025 MrBussey Consulting LLC</p><div><a href="mailto:Richard@MrBussey.com">Email</a><a href="https://www.linkedin.com/in/misterbussey">LinkedIn</a><a href="../../files/index.html">Download CV</a></div></div></footer><script src="../assets/reference.js"></script></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Enterprise ROI calculator | MrBussey Consulting</title>
+    <link rel="icon" href="../../assets/favicon.png" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../assets/reference.css" />
+  </head>
+  <body
+    class="reference"
+    data-page="enterprise-application-and-business-value/enterprise-roi-calculator.html"
+    data-root=".."
+  >
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="../../index.html"
+          ><img
+            src="../../assets/mrb-logo.svg"
+            alt=""
+            width="2022"
+            height="778"
+          /><span>MrBussey<small>Consulting LLC</small></span></a
+        >
+        <nav aria-label="Main navigation">
+          <a href="../../six-pillars/index.html">Services</a
+          ><a href="../../projects/index.html" aria-current="page">Projects</a
+          ><a href="../../sql-data-platforms/index.html">Data platforms</a
+          ><a href="../../about/index.html">Experience</a
+          ><a href="../../contact/index.html">Contact</a>
+        </nav>
+        <a class="nav-cv" href="../../files/index.html">CV</a>
+      </div>
+    </header>
+    <div class="reference-bar">
+      <div class="wrap reference-tools">
+        <a href="../index.html">EPAF Technical Reference</a>
+        <div>
+          <button
+            type="button"
+            aria-controls="nav"
+            aria-expanded="true"
+            id="toggle"
+          >
+            Contents</button
+          ><button type="button" onclick="window.print()">Print</button>
+        </div>
+      </div>
+    </div>
+    <div class="wrap reference-layout">
+      <nav id="nav" aria-label="EPAF reference contents">
+        <input
+          aria-label="Search reference"
+          id="search"
+          placeholder="Search reference…"
+          type="search"
+        /><button id="expand">Expand all</button>
+        <button id="collapse">Collapse all</button>
+        <div id="links"></div>
+      </nav>
+      <main id="content" class="reference-content">
+        <article>
+          <p class="reference-chapter">
+            6. Enterprise application and business value
+          </p>
+          <h1>Enterprise ROI calculator</h1>
+          <div class="calc" id="roi">
+            <label
+              >Annual baseline hours<input
+                data-currency="0"
+                max="50000"
+                min="0"
+                step="10"
+                type="range"
+                value="9360"
+              /><output class="slider-value">9,360</output></label
+            ><label
+              >Effort reduction %<input
+                data-currency="0"
+                max="100"
+                min="0"
+                step="5"
+                type="range"
+                value="40"
+              /><output class="slider-value">40</output></label
+            ><label
+              >Hourly cost<input
+                data-currency="1"
+                max="300"
+                min="0"
+                step="5"
+                type="range"
+                value="65"
+              /><output class="slider-value">$65</output></label
+            ><label
+              >Realizable capacity value %<input
+                data-currency="0"
+                max="100"
+                min="0"
+                step="5"
+                type="range"
+                value="75"
+              /><output class="slider-value">75</output></label
+            ><label
+              >Other annual benefits<input
+                data-currency="1"
+                max="250000"
+                min="0"
+                step="1000"
+                type="range"
+                value="25000"
+              /><output class="slider-value">$25,000</output></label
+            ><label
+              >Initial investment<input
+                data-currency="1"
+                max="1000000"
+                min="0"
+                step="5000"
+                type="range"
+                value="125000"
+              /><output class="slider-value">$125,000</output></label
+            ><label
+              >Annual maintenance<input
+                data-currency="1"
+                max="250000"
+                min="0"
+                step="1000"
+                type="range"
+                value="30000"
+              /><output class="slider-value">$30,000</output></label
+            >
+            <p class="result"></p>
+            <small
+              >Undiscounted; assumes full benefits from year one, constant
+              annual benefits and costs. Excludes taxes, financing and
+              delays.</small
+            >
+          </div>
+          <section class="expanded-reference">
+            <h3>Detailed reference</h3>
+            <h4>Financial interpretation</h4>
+            <p>
+              The model assumes annual baseline hours, percentage reduction,
+              hourly cost, realization rate, other annual benefits, initial
+              investment and annual maintenance. Realized labor value = baseline
+              hours × reduction × hourly cost × realization rate. Annual net
+              benefit = realized labor value + other benefits − maintenance.
+              First-year net = annual net − initial investment. Simple payback =
+              initial investment / annual net when positive. Three-year ROI = (3
+              × gross annual benefits − initial investment − 3 × maintenance) /
+              (initial investment + 3 × maintenance). The model is undiscounted
+              and assumes full annual benefits from year one. Recovered capacity
+              is not necessarily cash savings; validate realization and avoid
+              double counting.
+            </p>
+          </section>
+        </article>
+        <div class="page-links">
+          <a href="../index.html">Home</a>
+          <a href="illustrative-operational-value.html"
+            >Previous: Illustrative operational value</a
+          >
+          <a href="risk-reduction-and-kpis.html"
+            >Next: Risk reduction and KPIs</a
+          >
+        </div>
+      </main>
+    </div>
+    <footer>
+      <div class="wrap foot">
+        <p>© 2025 MrBussey Consulting LLC</p>
+        <div>
+          <a href="mailto:Richard@MrBussey.com">Email</a
+          ><a href="https://www.linkedin.com/in/misterbussey">LinkedIn</a
+          ><a href="../../files/index.html">Download CV</a>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/reference.js"></script>
+  </body>
+</html>
