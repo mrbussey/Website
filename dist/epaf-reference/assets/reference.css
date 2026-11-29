@@ -67,7 +67,7 @@
 /* EPAF draft watermark: screen and printed documentation. */
 .reference-content { position: relative; isolation: isolate; }
 .reference-content::before {
-  content: "DRAFT";
+  content: "DRAFT EPAF PENDING REVIEW";
   position: fixed;
   top: 50%; left: 50%;
   transform: translate(-50%, -50%) rotate(-35deg);
