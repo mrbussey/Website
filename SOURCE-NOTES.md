@@ -18,14 +18,14 @@ The homepage now leads with services grouped around three visitor needs, followe
 
 The original six photos were retrieved from the public GoDaddy-hosted pages and are bundled locally for review. The CDN identified them as Getty assets. Confirm that your GoDaddy/Getty usage terms cover reuse on a different host before publishing those images.
 
-| Pillar | Public GoDaddy CDN image ID |
-| --- | --- |
-| Smart Workflow Automation | 2187118644 |
-| Instant Insight Reporting | 840650660 |
-| Precision Data Integrity | 2160811416 |
-| Seamless System Sync | 2179705717 |
-| Scalable Data Foundations | 2222854853 |
-| High-Speed Custom Tooling | 687797800 |
+| Pillar                    | Public GoDaddy CDN image ID |
+| ------------------------- | --------------------------- |
+| Smart Workflow Automation | 2187118644                  |
+| Instant Insight Reporting | 840650660                   |
+| Precision Data Integrity  | 2160811416                  |
+| Seamless System Sync      | 2179705717                  |
+| Scalable Data Foundations | 2222854853                  |
+| High-Speed Custom Tooling | 687797800                   |
 
 The EPAF Technical Reference comes from the local Home Menu edition. The build wraps the original reference articles in the shared website header and footer, applies the site palette and typography, and keeps the reference’s search, contents, and interactive examples. Both the homepage project card and the EPAF project section link to its landing page.
 
